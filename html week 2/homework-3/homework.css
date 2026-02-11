@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nanum+Myeongjo&family=Varela+Round&display=swap');
+* {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+.top {
+    width: 100%;
+    height: 50px;
+    display: flex;
+}
+.br {
+    font-size: 24px;
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.br:hover {
+    background-color: rgb(197, 197, 197);
+}
+.projects {
+    display: flex;
+    font-size: 24px;
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 66.2%;
+}
+.box11 {
+    padding: 0px 10px;
+}
+.box12 {
+    padding: 0px 10px;
+}
+.box13 {
+    padding: 0px 10px;
+}
+.box11:hover {
+    background-color: rgb(197, 197, 197);
+}
+.box12:hover {
+    background-color: rgb(197, 197, 197);
+}
+.box13:hover {
+    background-color: rgb(197, 197, 197);
+}
+.box01 {
+    justify-content: center;
+    display: flex;
+    background-color: gray;
+}
+.box1 {
+    width: 98%;
+    height: 90vh;
+    background-image: url(./architect.jpg);
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+    gap: 10px;
+    color: white;
+    background-repeat: no-repeat;
+}
+.boxh1 {
+    background-color: rgba(0, 0, 0, 0.581);
+    font-size: 40px;
+}
+.all {
+    width: 96%;
+    margin-left: 2%;
+}
+.all1 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    flex-wrap: wrap;
+    margin: 10px 0px;
+    background-repeat: no-repeat;
+    height: 63vh;
+}
+.allh2 {
+    padding: 50px 0px 20px 0px;
+    margin-bottom: 20px;
+}
+.box02 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house5.jpg);
+    background-size: 100%;
+}
+.box02p {
+    background-color: black;
+    color: white;  
+}
+.box03 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house2.jpg);
+    background-size: 100%;
+}
+.box03p {
+    background-color: black;
+    color: white;
+}
+.box04 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house3.jpg);
+    background-size: 100%;
+}
+.box04p {
+    background-color: black;
+    color: white;
+}
+.box05 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house4.jpg);
+    background-size: 100%;
+}
+.box05p {
+    background-color: black;
+    color: white;
+}
+.box06 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house2.jpg);
+    background-size: 100%;   
+}
+.box02p {
+    background-color: black;
+    color: white;
+}
+.box07 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house5.jpg);
+    background-size: 100%;
+}
+.box03p {
+    background-color: black;
+    color: white;
+}
+.box08 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house4.jpg);
+    background-size: 100%;
+}
+.box04p {
+    background-color: black;
+    color: white;
+}
+.box09 {
+    width: 24%;
+    height: 29vh;
+    background-image: url(./house3.jpg);
+    background-size: 100%;
+}
+.box05p {
+    background-color: black;
+    color: white;   
+}
+.prof {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.prof1 {
+    width: 24%;
+}
+.img01 {
+    width: 100%;
+}
+.cont {
+    background-color: rgb(225, 225, 225);
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+}
+.cont:hover {
+    background-color: rgb(180, 180, 180);
+}
+.top1 {
+    width: 100%;
+}
+.top11 p {
+    border: 2px solid rgb(175, 175, 175);
+    font-size: 18px;
+    margin: 15px 0px;
+    padding: 10px;
+    color: gray;
+    border-radius: 5px;
+}
+.top11 p:hover {
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.send {
+    background-color: black;
+    color: white;
+    width: 14%;
+    padding: 10px;
+    border-radius: 5px;
+}
+.send:hover {
+    background-color: rgb(209, 209, 209);
+    color: black;
+    border-radius: 5px;
+}
+.w3 {
+    color: rgb(255, 255, 255);
+    text-decoration: none;  
+}
+.w3:hover {
+    color: rgb(39, 167, 39);
+    text-decoration: none;
+}
+.end {
+    background-color: black;
+    text-align: center;
+    height: 30px;
+    padding: 65px 0px;
+}

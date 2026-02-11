@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+}
+.top {
+    width: 80%;
+    margin-left: 10%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.top1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.bt1 {
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px solid #57b18a;
+    border-radius: 15px;
+    color: #57b18a;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.box1 {
+    display: flex;
+    justify-content: center;
+    gap: 68px;
+    padding: 15px;
+    font-size: 20px;
+    color: #7f7e83;
+    border-bottom: 1px solid #7f7e83;
+    border-top: 1px solid #7f7e83;
+}
+.select {
+    background-color: white; 
+    border: none;
+    outline: none; 
+    font-size: 19px;
+    color: #7f7e83;
+}
+.box2{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 100px 0;
+}
+.box21 {
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    color: #7f7e83;
+    width: 30%;
+}
+.all{
+    display: grid;
+    grid-template-columns: repeat(2,49%);
+    grid-template-rows: repeat(5,550px);
+    margin: 0 10%;
+    gap: 1% 30px;
+    
+}
+.case {
+    background-color: #e6e6fc;
+    border-radius: 16px;
+    padding: 50px;
+    grid-column: 1/3;
+    grid-row: 1;
+}
+.pos {
+    position: absolute;
+    top: 690px;
+    right: 290px;
+}
+.case1 {
+    background-color: #ffe3d8;
+    border-radius: 16px;
+    grid-column: 1/2;
+    grid-row: 2;
+    padding: 50px;
+    text-align: center;
+    font-size: 24px;
+    color: #3f3e42;
+}
+.case1 p {
+    margin-bottom: 50px;
+}
+.case2 {
+    background-color: #ddefe8;
+    border-radius: 16px;
+    padding: 50px;
+    text-align: center;
+    font-size: 24px;
+    color: #3f3e42;
+}
+.case2 p {
+    margin-bottom: 50px;
+}
+.case3 {
+    background-color: #ddefe8;
+    border-radius: 16px;
+    padding: 50px;
+    text-align: center;
+    font-size: 24px;
+    color: #3f3e42;
+}
+.case3 p {
+    margin-bottom: 50px;
+}
+.case4 {
+    background-color: #ffe3d8;
+    border-radius: 16px;
+    padding: 50px;
+    text-align: center;
+    font-size: 24px;
+    color: #3f3e42;
+}
+.case4 p {
+    margin-bottom: 50px;
+}
+.case5 {
+    background-color: #e6e6fc;
+    border-radius: 16px;
+    padding: 50px;
+    grid-column: 1/3;
+    grid-row: 4;
+    position: relative;
+}
+.p22 {
+    position: absolute;
+    top: 40px;
+    right: 100px;
+}
+.case6 {
+    background-color: #ffe3d8;
+    border-radius: 16px;
+    padding: 50px;
+    text-align: center;
+    font-size: 24px;
+    color: #3f3e42;
+}
+.case6 p {
+    margin-bottom: 50px;
+}
+.case7 {
+    background-color: #ddefe8;
+    border-radius: 16px;
+    padding: 50px 50px 0px 50px;
+    text-align: center;
+    font-size: 24px;
+    color: #3f3e42;
+}
+.case7 p {
+    margin-bottom: 50px;
+}
+.box3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    padding: 80px 400px 80px 200px;
+    align-items: center;
+    margin-top: 300px;
+    background-color: #cef0e1;
+    font-size: 20px;
+    color: #3f3e42;
+}
+.box31 {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.box4 {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 100px;
+    color: #3f3e42;
+    border-bottom: 1px solid #3f3e42;
+    margin-left: 10%;
+    padding-bottom: 50px;
+}
+.box41 {
+    width: 24%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.bt2 {
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px solid #57b18a;
+    border-radius: 5px;
+    color: #57b18a;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 45%;
+}
+.box42 {
+    width: 24%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.box5 {
+    display: flex;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.box51 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 45%;
+}
+.box52 {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.her{
+    width: 1250px;
+    margin: auto;
+    
+}
+.boxx{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.texx{
+    color: gray;
+}
+.texx1{
+    color: gray;
+    margin-left: 180px;
+}

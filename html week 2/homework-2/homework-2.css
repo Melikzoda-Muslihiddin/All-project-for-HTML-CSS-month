@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+}
+.all {
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 50px;
+}
+.top1 {
+    display: flex;
+    gap: 1.5%;
+    margin-top: 50px;
+    margin-bottom: 90px;
+}
+.box {
+    width: 24%;
+    text-align: center;
+}
+.h1 {
+    margin-bottom: 20px;
+}
+.p1 {
+    font-size: 20px;
+}
+.img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.top2 {
+    width: 18%;
+    height: 35px;
+    margin: auto;
+    display: flex;
+}
+.box1 {
+    width: 20%;
+    padding-left: 14px;
+    padding-top: 7px;
+}
+.box1:hover {
+    background-color: black;
+    color: white;
+    border-radius: 3px;
+    
+}
+.top3 {
+    text-align: center;
+}
+.top4 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 70px;
+}
+.foot {
+    width: 33%;
+}
+.blog {
+    width: 33%;
+    margin-right: 30px;
+}
+.blog1 {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    height: 8vh;
+    padding: 10px;
+}
+.blog1 {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    height: 8vh;
+    padding: 10px;
+}
+.blog1:hover {
+    background-color: rgb(206, 206, 206);
+}
+.trav {
+    display: flex;
+    gap: 5px;
+    margin-top: 30px;
+}
+.mlm {
+    margin-left: 5px;
+    background-color: rgb(130, 130, 130);
+    color: white;
+}
+.mlm1 {
+    margin-left: 5px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+}

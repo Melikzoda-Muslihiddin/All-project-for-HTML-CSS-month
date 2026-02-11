@@ -1,0 +1,14 @@
+* {
+    margin: 50px;
+}
+table {
+    width: 350px;
+}
+th {
+    border-radius: 50px;
+    background-color: rgb(58, 53, 53);
+    color: white;
+    border: 1px solid black;
+    width: 70px;
+    height: 70px;
+}

@@ -1,0 +1,78 @@
+* {
+    margin: 20;
+}
+/* table {
+    margin: 20px;
+    border: 1px solid black;
+
+}
+th {
+    border: 1px solid green;
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+}
+td {
+    border: 1px solid rgb(0, 0, 0);
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+caption {
+    margin-bottom: 20px;
+} */
+
+ table, td ,th {
+    border: 1px solid black;
+    border-collapse: collapse;
+    
+ }
+.yel {
+    background-color: yellow;
+    width: 70px;
+    height: 30px;
+}
+.sol {
+    background-color: salmon;
+    width: 40px;
+    height: 30px;
+    color: rgb(126, 0, 0);
+}
+.gre {
+    background-color: green;
+    width: 70px;
+    height: 30px;
+    color: rgb(0, 59, 0);
+}
+.d8 {
+    width: 70px;
+    height: 30px;
+    background-color: rgb(167, 189, 230);
+}
+
+/* table, td ,th {
+
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+caption {
+    border: 1px solid black;
+    margin-bottom: 5px;
+    height: 20px;
+    text-align: center;
+    padding: 10px;
+}
+.tr {
+    background-color: aqua;
+}
+.tr1 {
+    background-color: rgb(255, 151, 139);
+} */
+ 
+/* table, td, th{
+    border: 1px solid black;
+} */

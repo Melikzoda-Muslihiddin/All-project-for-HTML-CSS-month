@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+}
+.all {
+    width: 80%;
+    margin: 200px auto;
+    border: 5px solid red;
+    height: 500vh;
+    margin-bottom: 100vh;
+}
+.box {
+    height: 100px;
+}
+.box1{
+    background-color: brown;
+    position: relative;
+    z-index: 1;
+}
+.box2 {
+    background-color: skyblue;
+    position: sticky;
+    width: 100%;
+    left: 0px;
+    top: 0px;
+    z-index: 1;
+}
+.box3 {
+    background-color: lightgreen;
+    position: static;
+    z-index: 0;
+}

@@ -1,0 +1,11 @@
+* {
+    margin: 10px;
+}
+table,td,th {
+    border-collapse: collapse;
+    border: 1px solid gray;
+    padding: 10px;
+}
+td {
+    width: 30px;
+}
